@@ -1,0 +1,11 @@
+import 'dart:io';
+
+void main() {
+  stdout.write("Digite o primeiro número: ");
+  int a = int.parse(stdin.readLineSync()!);
+
+  stdout.write("Digite o segundo número: ");
+  int b = int.parse(stdin.readLineSync()!);
+
+  print("Soma: ${a + b}");
+}
